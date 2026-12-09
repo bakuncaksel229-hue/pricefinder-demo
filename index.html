@@ -1,0 +1,312 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PriceFinder | Find Better Prices in UAE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extra.css">
+    <link rel="stylesheet" href="features.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="logo">PriceFinder<span>.</span></a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
+                <a href="#how">How it works</a>
+            </nav>
+
+            <div class="nav-actions">
+                <span class="currency">AED</span>
+
+                <button class="cart-btn" id="cartButton" type="button" aria-label="Open cart">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <button class="sign-in" id="signInButton" type="button">Sign In</button>
+
+                <div class="user-menu" id="userMenu" hidden>
+                    <button class="user-btn" id="userButton" type="button">
+                        <span class="avatar" id="userAvatar">A</span>
+                        <span class="user-name" id="userName">Name</span>
+                    </button>
+
+                    <div class="user-dropdown" id="userDropdown" hidden>
+                        <p class="user-full-name" id="userFullName"></p>
+                        <p class="user-email" id="userEmail"></p>
+                        <button class="logout-btn" id="logoutButton" type="button">Log out</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="container">
+            <span class="hero-label">SMARTER SHOPPING IN UAE</span>
+
+            <h1>Find the Best Price.<br>
+                <span class="gradient-text">Save More.</span>
+            </h1>
+
+            <p>
+                Compare electronics across UAE stores. We count price, delivery,
+                stock and seller rating, so you see the real best deal.
+            </p>
+
+            <form class="search-form" id="searchForm">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search phones, laptops, TVs, cameras, gaming and more..."
+                    autocomplete="off"
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="hero-stats">
+                <div>
+                    <strong id="statProducts">0</strong>
+                    <span>Products</span>
+                </div>
+                <div>
+                    <strong id="statOffers">0</strong>
+                    <span>Store offers</span>
+                </div>
+                <div>
+                    <strong id="statStores">0</strong>
+                    <span>UAE stores</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">EXPLORE</span>
+                    <h2>Shop by Category</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" data-category="Smartphones" type="button">📱 Smartphones</button>
+                <button class="category-card" data-category="Laptops" type="button">💻 Laptops</button>
+                <button class="category-card" data-category="Headphones" type="button">🎧 Headphones</button>
+                <button class="category-card" data-category="Smartwatches" type="button">⌚ Smartwatches</button>
+                <button class="category-card" data-category="Tablets" type="button">📱 Tablets</button>
+                <button class="category-card" data-category="TVs" type="button">📺 TVs</button>
+                <button class="category-card" data-category="Monitors" type="button">🖥️ Monitors</button>
+                <button class="category-card" data-category="Gaming" type="button">🎮 Gaming</button>
+                <button class="category-card" data-category="Cameras" type="button">📷 Cameras</button>
+                <button class="category-card" data-category="Speakers" type="button">🔊 Speakers</button>
+                <button class="category-card" data-category="Home Appliances" type="button">🏠 Home Appliances</button>
+                <button class="category-card" data-category="Networking" type="button">📡 Networking</button>
+                <button class="category-card" data-category="Storage" type="button">💾 Storage</button>
+                <button class="category-card" data-category="Accessories" type="button">🔌 Accessories</button>
+                <button class="category-card" data-category="Desktops & PCs" type="button">🖥️ Desktops & PCs</button>
+                <button class="category-card" data-category="Computer Components" type="button">🧩 Computer Components</button>
+                <button class="category-card" data-category="Printers & Scanners" type="button">🖨️ Printers & Scanners</button>
+                <button class="category-card" data-category="Projectors" type="button">📽️ Projectors</button>
+                <button class="category-card" data-category="Drones" type="button">🚁 Drones</button>
+                <button class="category-card" data-category="Smart Home" type="button">🏡 Smart Home</button>
+                <button class="category-card" data-category="Power & UPS" type="button">🔋 Power & UPS</button>
+                <button class="category-card" data-category="Car Tech" type="button">🚗 Car Tech</button>
+                <button class="category-card" data-category="Microphones" type="button">🎙️ Microphones</button>
+                <button class="category-card" data-category="Streaming & Capture" type="button">📹 Streaming & Capture</button>
+                <button class="category-card" data-category="Kitchen Appliances" type="button">🍳 Kitchen Appliances</button>
+                <button class="category-card" data-category="Cleaning Appliances" type="button">🧹 Cleaning Appliances</button>
+                <button class="category-card" data-category="Personal Care Tech" type="button">🪒 Personal Care Tech</button>
+                <button class="category-card" data-category="Office Tech" type="button">🗂️ Office Tech</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="products">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">OUR SELECTION</span>
+                    <h2>Popular Products</h2>
+                    <p id="resultCount">Discover electronics and compare prices.</p>
+                </div>
+
+                <div class="heading-actions">
+                    <select id="sortSelect" class="sort-select" aria-label="Sort products">
+                        <option value="default">Sort: Featured</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="savings">Biggest savings</option>
+                        <option value="name">Name A–Z</option>
+                    </select>
+
+                    <button id="showAll" class="show-all" type="button">View All</button>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how-section" id="how">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">HOW IT WORKS</span>
+                    <h2>How we pick the best deal</h2>
+                </div>
+            </div>
+
+            <div class="how-grid">
+                <div class="how-card">
+                    <span class="how-icon">💰</span>
+                    <h3>Total cost</h3>
+                    <p>Price plus delivery, so a cheap item with expensive shipping doesn't fool you.</p>
+                </div>
+
+                <div class="how-card">
+                    <span class="how-icon">📦</span>
+                    <h3>In stock only</h3>
+                    <p>Out-of-stock offers are never picked as the best deal.</p>
+                </div>
+
+                <div class="how-card">
+                    <span class="how-icon">⭐</span>
+                    <h3>Seller rating</h3>
+                    <p>If two totals are equal, the better-rated store wins.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <a href="#home" class="logo footer-logo">PriceFinder<span>.</span></a>
+            <p>Compare smarter. Shop better.</p>
+            <p class="copyright">© 2026 PriceFinder. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="cart-close" id="cartClose" type="button">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">AED 0</strong>
+            </div>
+
+            <div class="cart-summary-row">
+                <span>Delivery</span>
+                <strong id="cartDelivery">AED 0</strong>
+            </div>
+
+            <div class="cart-summary-row total">
+                <span>Total</span>
+                <strong id="cartTotal">AED 0</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutButton" type="button">Checkout</button>
+            <button class="clear-cart" id="clearCart" type="button">Clear cart</button>
+        </div>
+    </aside>
+
+    <!-- AUTH MODAL -->
+    <div class="auth-overlay" id="authOverlay">
+        <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+            <button class="modal-close" id="authClose" type="button">&times;</button>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="signin" type="button">Sign In</button>
+                <button class="auth-tab" data-tab="signup" type="button">Create Account</button>
+            </div>
+
+            <h2 id="authTitle">Welcome back</h2>
+            <p class="auth-sub" id="authSub">Sign in to check out and save your cart.</p>
+            <p class="auth-error" id="authError" role="alert"></p>
+
+            <!-- SIGN IN FORM -->
+            <form class="auth-form" id="signinForm" novalidate>
+                <label for="signinEmail">Email</label>
+                <input type="email" id="signinEmail" placeholder="you@example.com" autocomplete="email" required>
+
+                <label for="signinPassword">Password</label>
+                <input type="password" id="signinPassword" placeholder="Your password" autocomplete="current-password" required>
+
+                <label class="show-pass">
+                    <input type="checkbox" data-toggle-pass="signinPassword"> Show password
+                </label>
+
+                <button class="auth-submit" type="submit">Sign In</button>
+
+                <p class="auth-switch">
+                    No account yet? <button type="button" data-tab="signup">Create one</button>
+                </p>
+            </form>
+
+            <!-- SIGN UP FORM -->
+            <form class="auth-form" id="signupForm" novalidate hidden>
+                <label for="signupName">Full name</label>
+                <input type="text" id="signupName" placeholder="Your name" autocomplete="name" required>
+
+                <label for="signupEmail">Email</label>
+                <input type="email" id="signupEmail" placeholder="you@example.com" autocomplete="email" required>
+
+                <label for="signupPassword">Password</label>
+                <input type="password" id="signupPassword" placeholder="At least 8 characters" autocomplete="new-password" required>
+
+                <label for="signupConfirm">Confirm password</label>
+                <input type="password" id="signupConfirm" placeholder="Repeat password" autocomplete="new-password" required>
+
+                <label class="show-pass">
+                    <input type="checkbox" data-toggle-pass="signupPassword,signupConfirm"> Show passwords
+                </label>
+
+                <button class="auth-submit" type="submit">Create Account</button>
+
+                <p class="auth-switch">
+                    Already registered? <button type="button" data-tab="signin">Sign in</button>
+                </p>
+            </form>
+
+            <p class="demo-notice">
+                Demo: accounts are stored only in this browser. Don't use a real password you use elsewhere.
+            </p>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="features.js"></script>
+    <script src="catalog.js"></script>
+    <script src="script.js"></script>
+    <script src="live.js"></script>
+    
+</body>
+</html>

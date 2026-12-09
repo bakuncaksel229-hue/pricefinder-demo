@@ -1,0 +1,98 @@
+/* =================================
+   PRICEFINDER - EXTRA STYLES (v2)
+   Store filter, "Show more", stock note
+================================= */
+
+.heading-actions {
+    flex-wrap: wrap;
+}
+
+.store-select {
+    max-width: 210px;
+}
+
+.stock-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin: -8px 0 16px;
+}
+
+.load-more-wrap {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.load-more {
+    background: var(--blue);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 34px;
+    font-weight: 800;
+    font-size: 15px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.load-more:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+}
+
+.product-placeholder {
+    font-size: 72px;
+}
+
+@media (max-width: 600px) {
+    .store-select {
+        max-width: 100%;
+        flex: 1;
+    }
+}
+
+
+/* =================================
+   LIVE PRICES
+================================= */
+
+.live-pill {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.live-pill.on  { background: var(--green-soft); color: var(--green); border: 1px solid #bbf7d0; }
+.live-pill.off { background: var(--bg-soft);    color: var(--muted); border: 1px solid var(--border); }
+
+.drop-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    background: var(--red);
+    color: white;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 5px 11px;
+    border-radius: 999px;
+}
+
+.old-price {
+    color: var(--light);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.product-card.flash {
+    animation: flash 1.6s ease;
+}
+
+@keyframes flash {
+    0%   { box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.55); }
+    100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+}
+
+@media (max-width: 900px) {
+    .live-pill { display: none; }
+}
